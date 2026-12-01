@@ -1,0 +1,228 @@
+/*
+  Generated from design-tokens.json. Edit values in Figma, re-export, and
+  regenerate. Don't edit by hand.
+*/
+
+:root {
+  /* ─── Primitives: color ─── */
+  --color-cream-50: #f9faf5;
+  --color-cream-100: #f7f7f5;
+  --color-cream-200: #e9e4da;
+  --color-cream-300: #e7e1d9;
+  --color-cream-400: #c6c2ba;
+  --color-linen-100: #f8f1e0;
+  --color-brown-500: #938382;
+  --color-brown-600: #735e5d;
+  --color-brown-700: #3a2b25;
+  --color-brown-800: #3d2424;
+  --color-brown-900: #211b1a;
+  --color-ink-700: #4a4040;
+  --color-orange-500: #ff8629;
+  --color-orange-700: #c64c00;
+  --color-orange-500-40: #ff862966; /* source name "orange/500 40" has a stray space — renamed */
+  --color-yellow-500: #fcb700;
+
+  /* ─── Primitives: space ─── */
+  --space-2: 2px;
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-40: 40px;
+  --space-48: 48px;
+  --space-64: 64px;
+  --space-80: 80px;
+  --space-96: 96px;
+  --space-128: 128px;
+
+  /* ─── Primitives: radius ─── */
+  --radius-2: 2px;
+  --radius-4: 4px;
+  --radius-8: 8px;
+  --radius-12: 12px;
+  --radius-16: 16px;
+  --radius-24: 24px;
+  --radius-full: 999px;
+
+  /* ─── Primitives: font family ───
+     --font-family-sans intentionally stays on Geist rather than Figma's
+     primitive value (Manrope) — a deliberate call, not an oversight; worth
+     reconciling in Figma if that's meant to change too. */
+  --font-family-serif: 'new-spirit', Georgia, serif;
+  --font-family-sans: 'Geist Sans', 'Geist', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+
+  /* ─── Primitives: font size / weight ─── */
+  --font-size-12: 12px;
+  --font-size-14: 14px;
+  --font-size-16: 16px;
+  --font-size-18: 18px;
+  --font-size-20: 20px;
+  --font-size-24: 24px;
+  --font-size-28: 28px;
+  --font-size-36: 36px;
+  --font-size-40: 40px;
+  --font-size-64: 64px;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+
+  /* ─── Color · Light (default theme) ─── */
+  --color-surface-page: var(--color-cream-100);
+  --color-surface-raised: var(--color-cream-50);
+  --color-surface-subtle: var(--color-linen-100);
+  --color-surface-chip: var(--color-cream-300);
+  --color-surface-hover: var(--color-cream-200);
+  --color-text-main: var(--color-brown-800);
+  --color-text-muted: var(--color-brown-600);
+  --color-border-default: var(--color-cream-400);
+  --color-text-on-accent: var(--color-cream-50);
+  --color-accent-primary: var(--color-orange-700);
+  --color-accent-secondary: var(--color-yellow-500);
+  --color-text-accent: var(--color-accent-primary);
+  /* "color/on surface" (Color · Light) is a malformed/duplicate variable name — skipped. */
+
+  /* ─── Spacing · Desktop (default) ─── */
+  --space-stack-label-to-title: var(--space-12);
+  --space-stack-title-to-body: var(--space-16);
+  --space-section-gap: var(--space-128);
+  --space-page-margin: var(--space-40);
+  --space-card-padding: var(--space-24);
+
+  /* ─── Typography · Desktop (default) ───
+     Fixed a naming mismatch from the Figma export: Desktop prefixed display,
+     title-lg, title-md, lead and body-lg with "desktop-" while Mobile used
+     bare names for every role, so those 5 never actually received a mobile
+     override. Dropped the "desktop-" prefix here to match. */
+  --type-display-family: var(--font-family-serif);
+  --type-display-size: var(--font-size-64);
+  --type-display-line-height: 76px;
+  /* title-lg/md/sm sizes bumped (36→40, 28→32, 20→24) per explicit request;
+     line-heights recalculated at each role's original ratio, rounded to the
+     nearest whole pixel (title-lg ×1.1944, title-md ×1.2143, title-sm ×1.2). */
+  --type-title-lg-family: var(--font-family-serif);
+  --type-title-lg-size: var(--font-size-40);
+  --type-title-lg-line-height: 48px;
+  --type-title-md-family: var(--font-family-serif);
+  --type-title-md-size: 32px;
+  --type-title-md-line-height: 39px;
+  --type-title-sm-family: var(--font-family-serif);
+  --type-title-sm-size: var(--font-size-24);
+  --type-title-sm-line-height: 29px;
+  --type-lead-family: var(--font-family-sans);
+  --type-lead-size: var(--font-size-24);
+  --type-lead-line-height: 29px;
+  --type-body-lg-family: var(--font-family-sans);
+  --type-body-lg-size: var(--font-size-20);
+  --type-body-lg-line-height: 28px;
+  --type-body-family: var(--font-family-sans);
+  --type-body-size: var(--font-size-16);
+  --type-body-line-height: 26px;
+  --type-body-sm-family: var(--font-family-sans);
+  --type-body-sm-size: var(--font-size-14);
+  --type-body-sm-line-height: 20px;
+  --type-label-family: var(--font-family-sans);
+  --type-label-size: var(--font-size-14);
+  --type-label-line-height: 17px;
+  --type-caption-family: var(--font-family-sans);
+  --type-caption-size: var(--font-size-14);
+  --type-caption-line-height: 20px;
+}
+
+/* ─── Theme: light (explicit; no implied defaults) ─── */
+.theme--light {
+  --color-surface-page: var(--color-cream-100);
+  --color-surface-raised: var(--color-cream-50);
+  --color-surface-subtle: var(--color-linen-100);
+  --color-surface-chip: var(--color-cream-300);
+  --color-surface-hover: var(--color-cream-200);
+  --color-text-main: var(--color-brown-800);
+  --color-text-muted: var(--color-brown-600);
+  --color-border-default: var(--color-cream-400);
+  --color-text-on-accent: var(--color-cream-50);
+  --color-accent-primary: var(--color-orange-700);
+  --color-accent-secondary: var(--color-yellow-500);
+  --color-text-accent: var(--color-accent-primary);
+}
+
+/* ─── Theme: dark (explicit; no implied defaults) ───
+   Several Color · Dark roles are marked "placeholder, not designed yet" in
+   Figma (surface-raised, surface-subtle, surface-chip, surface-hover,
+   border-default) — carried over as-is. Nothing in the site applies
+   .theme--dark yet, so this has no visual effect today. */
+.theme--dark {
+  --color-surface-page: var(--color-brown-900);
+  --color-surface-raised: var(--color-brown-900);
+  --color-surface-subtle: var(--color-ink-700);
+  --color-surface-chip: var(--color-ink-700);
+  --color-surface-hover: var(--color-ink-700);
+  --color-text-main: var(--color-cream-50);
+  --color-text-muted: var(--color-brown-500);
+  --color-border-default: var(--color-ink-700);
+  --color-text-on-accent: var(--color-brown-800);
+  --color-accent-primary: var(--color-orange-500);
+  --color-accent-secondary: var(--color-yellow-500);
+  --color-text-accent: var(--color-orange-500);
+  --color-graphic-track: var(--color-brown-700);
+  --color-graphic-empty-station: var(--color-brown-700);
+  --color-graphic-empty-station-border: var(--color-surface-page);
+  --color-graphic-train: var(--color-orange-500);
+  --color-graphic-train-station-border: var(--color-orange-500);
+  --color-graphic-highlight: #ffffff;
+  --color-graphic-glow: var(--color-orange-500-40);
+  --color-graphic-train-station-fill: var(--color-surface-page);
+}
+
+/* ─── Spacing · Mobile / Typography · Mobile ───
+   Covers tablet portrait and smaller; tablet landscape and up use the
+   Desktop values above. Narrowed from Figma's 1023px to 768px — 1023px was
+   triggering on ordinary half-width desktop windows, not just small
+   screens. */
+@media (max-width: 768px) {
+  :root {
+    --space-stack-label-to-title: var(--space-12);
+    --space-stack-title-to-body: var(--space-16);
+    --space-section-gap: var(--space-80);
+    --space-page-margin: var(--space-24);
+    --space-card-padding: var(--space-16);
+
+    --type-display-family: var(--font-family-serif);
+    --type-display-size: var(--font-size-36);
+    --type-display-line-height: 44px;
+    /* Mobile sizes stepped up by the same amount as their desktop
+       counterparts (title-lg -8, title-md -4, title-sm -2 from desktop),
+       keeping the same size ordering; line-heights recalculated at each
+       role's original mobile ratio, rounded to the nearest whole pixel. */
+    --type-title-lg-family: var(--font-family-serif);
+    --type-title-lg-size: 32px;
+    --type-title-lg-line-height: 39px;
+    --type-title-md-family: var(--font-family-serif);
+    --type-title-md-size: var(--font-size-28);
+    --type-title-md-line-height: 34px;
+    --type-title-sm-family: var(--font-family-serif);
+    --type-title-sm-size: 22px;
+    --type-title-sm-line-height: 27px;
+    --type-lead-family: var(--font-family-sans);
+    --type-lead-size: var(--font-size-20);
+    --type-lead-line-height: 24px;
+    --type-body-lg-family: var(--font-family-sans);
+    --type-body-lg-size: var(--font-size-18);
+    --type-body-lg-line-height: 25px;
+    --type-body-family: var(--font-family-sans);
+    --type-body-size: var(--font-size-16);
+    --type-body-line-height: 26px;
+    --type-body-sm-family: var(--font-family-sans);
+    --type-body-sm-size: var(--font-size-14);
+    --type-body-sm-line-height: 20px;
+    /* type/label/family (Typography · Mobile) references the nonexistent
+       primitives.font.family.label in Figma — set to sans to match Desktop
+       and every other role, rather than leaving it unset. */
+    --type-label-family: var(--font-family-sans);
+    --type-label-size: var(--font-size-14);
+    --type-label-line-height: 17px;
+    --type-caption-family: var(--font-family-sans);
+    --type-caption-size: var(--font-size-14);
+    --type-caption-line-height: 20px;
+  }
+}
